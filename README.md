@@ -24,6 +24,7 @@ The project integrates AutoCAD drafting and Excel-based engineering calculations
 
 ## HVAC Layout
 
+![Office HVAC System Layout](HVAC_Layout_Preview.png)
 [View Final HVAC Layout (PDF)](Office_HVAC_Final_Layout.pdf)
 
 The layout includes:
